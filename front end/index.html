@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Todo Auth App</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<style>
+ 
+</style>
+
+<body>
+  <div id="container">
+    <button id="Start" onclick="Start()">Start</button>
+    <div class="signup">
+      <h1>Sign up</h1>
+      <input type="text" id="signup-user" placeholder="Enter username"/>
+      <input type="password" id="signup-pass" placeholder="Enter password"/>
+      <button onclick="signup()">Submit</button>
+    </div>
+
+    <div class="Login">
+      <h1>Login</h1>
+      <input type="text" id="Login-user" placeholder="Enter username"/>
+      <input type="password" id="Login-pass" placeholder="Enter password"/>
+      <button onclick="signin()">Login</button>
+    </div>
+
+    <div id="logout"></div>
+
+  
+
+    <div id="todo-section">
+      <h2>Todo App</h2>
+      <ul id="todo-list"></ul>
+      <input type="text" id="todo-input" placeholder="Add a task"/>
+      <!-- ✅ Correct call to addTodo() -->
+      <button onclick="addTodo()">Add Todo</button>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.7.7/axios.min.js"></script>
+  <script src="index2.js"></script>
+</body>
+</html>
